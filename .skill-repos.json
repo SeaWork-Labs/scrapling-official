@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "使用Scrapling抓取网页，具备反机器人绕过（如Cloudflare Turnstile）、隐身无头浏览、爬虫框架、自适应抓取和JavaScript渲染功能。适用于需要抓取、爬取或提取网站数据的场景；web_fetch失败时；网站有反机器人防护时。"
+}
